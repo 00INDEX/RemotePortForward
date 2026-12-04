@@ -2,9 +2,10 @@
   "name": "remote-port-forward-ui",
   "displayName": "Remote Ports Companion",
   "description": "Local companion for Remote Ports. Included automatically when installing Remote Ports from the registry.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "00index",
   "license": "MIT",
+  "icon": "media/icon.png",
   "type": "module",
   "engines": {
     "vscode": "^1.95.0"

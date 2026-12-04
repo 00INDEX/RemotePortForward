@@ -36,8 +36,8 @@ npm run package
 
 The packages and their SHA-256 checksums are written to `artifacts/`.
 
-1. Install `remote-ports-local-0.1.0.vsix` on the local computer using **Extensions: Install from VSIX...**.
-2. Connect to the SSH workspace and install `remote-ports-remote-0.1.0.vsix` on the remote host.
+1. Install `remote-ports-local-0.1.1.vsix` on the local computer using **Extensions: Install from VSIX...**.
+2. Connect to the SSH workspace and install `remote-ports-remote-0.1.1.vsix` on the remote host.
 3. Open the **Remote Ports** panel and select **Forward an Address**.
 4. Enter the target address and the remote port, then connect to `127.0.0.1:<forwarded-port>` from the remote application.
 

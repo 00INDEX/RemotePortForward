@@ -2,9 +2,10 @@
   "name": "remote-port-forward",
   "displayName": "Remote Ports",
   "description": "Expose TCP services from your computer or LAN on remote loopback ports.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "00index",
   "license": "MIT",
+  "icon": "media/icon.png",
   "type": "module",
   "engines": {
     "vscode": "^1.95.0"

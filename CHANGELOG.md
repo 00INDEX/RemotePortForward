@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Add extension icons for Remote Ports and Remote Ports Companion.
+
 ## 0.1.0
 
 - Add reverse TCP forwarding through the existing Remote-SSH connection.

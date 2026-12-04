@@ -36,7 +36,7 @@ try {
     await mkdir(stage, { recursive: true });
     await writeFile(join(stage, 'package.json'), JSON.stringify(manifest, null, 2) + '\n');
     await writeFile(join(stage, '.vscodeignore'), '.vscodeignore\n**/*.map\n');
-    for (const file of ['dist', ...(kind === 'local' ? ['media'] : [])]) {
+    for (const file of ['dist', 'media']) {
       await cp(resolve('packages', kind, file), join(stage, file), {
         recursive: true, filter: path => !path.endsWith('.map'),
       });
